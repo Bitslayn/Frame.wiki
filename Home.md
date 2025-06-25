@@ -16,6 +16,6 @@ Borders (pan, scale, region)
 This will explore more complicated concepts, like ordering layers, panning layers to the sides of the screen, scaling and setting a repeating texture,
 with the goal of creating borders.
 
-Screens (visible, maximized)
+Screens (visible, maximized, color)
 The code-centric category, will explain how to check the screen the host is on, set the visibility of layers based on the current screen (maximized or minimized),
 and how to force a layer to appear maximized. Will include a snippet for playing and stopping a song when the player starts and stops rendering the preview.
