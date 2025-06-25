@@ -6,13 +6,13 @@ Welcome to the Frame wiki!
 4. Borders
 5. Screens
 
-Backgrounds (mode, parallax)
+Backgrounds (mode, order, parallax)
 This will explain how to create a simple background, going into the different picture modes, and introducing the parallax effect.
 
 Animated Textures & UV Mapping (size, frame, frametime)
 This will brush on how to set the UV size, frame, and animation frametime, with two goals: making an animated texture, and allowing for setting the UV.
 
-Borders (order, pan, scale, region)
+Borders (pan, scale, region)
 This will explore more complicated concepts, like ordering layers, panning layers to the sides of the screen, scaling and setting a repeating texture,
 with the goal of creating borders.
 
