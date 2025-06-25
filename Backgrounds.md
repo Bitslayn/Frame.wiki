@@ -1,1 +1,0 @@
-This page will explain how you can create a simple background for your avatar using Frame, what the different picture modes are, and how to use the parallax effect.
